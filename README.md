@@ -19,7 +19,18 @@ It serves as a quick reference for developers, designers, and creators who want 
 - [Multi AI](https://multi-ai.ai/en)  
 - [ChatGPT](https://chatgpt.com/)  
 - [Perplexity AI](https://www.perplexity.ai/)  
-- [Runway ML](https://runwayml.com/)  
+- [Runway ML](https://runwayml.com/)
+
+### 🚀 AI Tools for Coding & Full-Stack Development
+
+- [Google Antogravity](https://antigravity.dev/)  
+- [Cursor](https://cursor.sh/)  
+- [Windsurf](https://windsurf.com/)  
+- [Trae](https://www.trae.ai/)  
+- [Zed](https://zed.dev/)  
+- [Devin](https://www.cognition-labs.com/devin)  
+- [Taskade Genesis](https://www.taskade.com/)  
+- [Qoder](https://qoder.ai/)  
 
 ### 3) 🤖 AI & Coding Assistants ..................
 - [Blackbox AI](https://www.blackbox.ai/)  
