@@ -23,7 +23,7 @@ It serves as a quick reference for developers, designers, and creators who want 
 
 ### 🚀 AI Tools for Coding & Full-Stack Development
 
-- [Google Antogravity](https://antigravity.dev/)  
+- [Google Antogravity](https://antigravity.google/download)  
 - [Cursor](https://cursor.sh/)  
 - [Windsurf](https://windsurf.com/)  
 - [Trae](https://www.trae.ai/)  
