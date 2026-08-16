@@ -45,6 +45,9 @@ It serves as a quick reference for developers, designers, and creators who want 
 - [Cursor](https://cursor.com/)  
 - [Qoder AI](https://qoder.ai/)  
 
+### 🧪 AI Testing & QA
+- [Agent QA](https://github.com/vostride/agent-qa)
+
 ### 5) 🎨 Design & Frontend .......................
 - [Tailwind CSS](https://tailwindcss.com/) 
 
